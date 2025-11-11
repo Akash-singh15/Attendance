@@ -1,0 +1,10 @@
+RollNo,Name,Present/Absent
+1,Akash,Present
+3,Simran,Present
+4,Neha,Present
+6,Raj,Present
+7,Meena,Present
+9,Rahul,Present
+10,Priya,Present
+12,Manish,Present
+13,Anjali,Present
